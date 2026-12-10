@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f1f5f9;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 24px;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 8px 0;
+}
+
+.eyebrow {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.notice {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #fef3c7;
+    color: #92400e;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+.stat, .panel {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.stat span {
+    display: block;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.stat strong {
+    font-size: 28px;
+}
+
+.panel {
+    margin-bottom: 22px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    margin: 8px 0;
+}
+
+.numbers {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 8px;
+    margin: 22px 0;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 12px 18px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.numbers button {
+    background: #e2e8f0;
+    color: #1e293b;
+    padding: 14px 5px;
+}
+
+.numbers button.selected {
+    background: #2563eb;
+    color: white;
+}
+
+.secondary {
+    background: #475569;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+code {
+    display: block;
+    background: #f1f5f9;
+    padding: 12px;
+    overflow-wrap: anywhere;
+    border-radius: 6px;
+}
+
+#message {
+    color: #166534;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .numbers {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}

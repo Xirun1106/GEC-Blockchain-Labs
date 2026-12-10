@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Casino DApp - Lab 5</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header>
+            <p class="eyebrow">GEC Blockchain Labs | Assignment 5</p>
+            <h1>Casino Ethereum DApp</h1>
+            <p>Private blockchain laboratory demonstration</p>
+            <div class="notice">
+                TEST ETH ONLY — No real money
+            </div>
+        </header>
+
+        <section class="stats">
+            <div class="stat">
+                <span>Current Round</span>
+                <strong id="round">-</strong>
+            </div>
+            <div class="stat">
+                <span>Number of Bets</span>
+                <strong id="count">-</strong>
+            </div>
+            <div class="stat">
+                <span>Total Test ETH</span>
+                <strong id="pool">-</strong>
+            </div>
+            <div class="stat">
+                <span>Last Winning Number</span>
+                <strong id="winner">-</strong>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Select Your Number</h2>
+
+            <label for="player">Demo Account</label>
+            <select id="player"></select>
+
+            <p>Test amount: <b id="amount">0.1</b> ETH</p>
+
+            <div id="numbers" class="numbers"></div>
+
+            <div class="actions">
+                <button id="submit">Submit Selection</button>
+                <button id="claim" class="secondary">
+                    Claim Reward
+                </button>
+                <button id="refresh" class="secondary">
+                    Refresh
+                </button>
+            </div>
+
+            <p>Available reward:
+                <strong id="reward">0</strong> test ETH
+            </p>
+
+            <p id="message" role="status">Loading...</p>
+        </section>
+
+        <section class="panel">
+            <h2>Blockchain Information</h2>
+            <p>Network: Private Ethereum Development Chain</p>
+            <p>Chain ID: <span id="chain">-</span></p>
+            <p>Contract Address:</p>
+            <code id="contract">-</code>
+
+            <h3>Last Transaction Hash</h3>
+            <code id="transaction">-</code>
+
+            <h3>Settlement Transaction Hash</h3>
+            <code id="settlement">-</code>
+        </section>
+
+        <footer>
+            Introduction to Ethereum and Cloud Blockchain
+            Solutions Engineering
+        </footer>
+    </main>
+</body>
+</html>
